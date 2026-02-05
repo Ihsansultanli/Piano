@@ -1,0 +1,90 @@
+body {
+  background-color: #fbc02d;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 10px;
+  text-transform: uppercase;
+}
+
+#demo {
+  font-style: italic;
+  margin-bottom: 30px;
+}
+
+.piano {
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.key, .black-key {
+  width: 40px;
+  height: 200px;
+  margin: 0 2px;
+  border: 1px solid black;
+  background-color: white;
+  position: relative;
+  z-index: 1;
+}
+
+.keynote {
+  position: absolute;
+  bottom: 5px;
+  width: 100%;
+  text-align: center;
+  font-weight: bold;
+}
+
+.black-key {
+  height: 120px;
+  width: 30px;
+  background-color: black;
+  color: white;
+  position: absolute;
+  z-index: 2;
+}
+
+#c-sharp-key { left: 50px; }
+#d-sharp-key { left: 95px; }
+#f-sharp-key { left: 185px; }
+#g-sharp-key { left: 230px; }
+#a-sharp-key { left: 275px; }
+
+#lyrics {
+  background-color: #f44336;
+  padding: 20px;
+  display: inline-block;
+  color: white;
+  border-radius: 10px;
+}
+
+#lyrics section {
+  display: inline-block;
+  margin: 5px 10px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #ffc107;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #ffb300;
+}
+
+.column-optional {
+  display: none;
+}
